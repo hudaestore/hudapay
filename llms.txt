@@ -1,0 +1,30 @@
+# HudaPay
+
+Updated: 2026-12-11.
+> HudaPay is a payment automation platform from HUDA e-STORE (Dhaka, Bangladesh). Merchants accept payments on their own bKash, Nagad, Rocket and Upay numbers. HudaPay verifies each payment automatically — by matching the amount and payment session from the payment SMS — and confirms the order. Money goes directly to the merchant's own mobile banking number; HudaPay does not hold it.
+
+## How it works
+
+- The merchant subscribes and connects their own bKash / Nagad / Rocket / Upay numbers.
+- The customer pays to the merchant's own number from HudaPay's hosted payment page.
+- The Android SMS companion app forwards the payment SMS to the HudaPay engine.
+- The engine matches amount + session, blocks duplicate TrxIDs, and fires a webhook/callback to confirm the order.
+
+## What merchants get
+
+- Hosted payment page with a payment session flow
+- Merchant dashboard with live figures
+- Android SMS companion app + matching engine
+- WooCommerce plugin and public API
+- Webhooks and callbacks for order confirmation
+- Subscription plans (monthly / yearly), no per-transaction percentage
+
+## Payment methods
+
+- bKash, Nagad, Rocket, Upay, Bangla QR and more. The exact methods shown on each payment page apply.
+
+## Contact
+
+- Built by HUDA e-STORE — https://hudaestore.com
+- Email: info@hudaestore.com
+- WhatsApp: 01948872605 (https://wa.me/8801948872605)
