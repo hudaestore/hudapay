@@ -1,5 +1,7 @@
 # HudaPay
 
+![HudaPay logo](assets/hudapay-logo.png)
+
 HudaPay — Bangladesh's payment automation platform, built by HUDA e-STORE (Dhaka, Bangladesh).
 
 Merchants accept payments on their **own** bKash, Nagad, Rocket and Upay numbers. HudaPay verifies each payment automatically and confirms the order — the money never passes through HudaPay.
@@ -23,6 +25,11 @@ Merchants accept payments on their **own** bKash, Nagad, Rocket and Upay numbers
 ## Payment methods
 
 bKash, Nagad, Rocket, Upay, Bangla QR and more — the exact methods shown on each payment page apply.
+
+## Downloads
+
+- HudaPay SMS app (Android): https://hudaestore.cyou/downloads/HudaPay-SMS.apk
+- HudaPay WooCommerce plugin: https://hudaestore.cyou/downloads/hudapay-woocommerce.zip
 
 ## Contact
 
