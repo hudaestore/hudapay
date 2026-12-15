@@ -58,6 +58,16 @@ The Android SMS companion app forwards payment SMS securely to the verification 
 - Scam Shield filters forged payment SMS
 - Every payment is logged in the merchant dashboard with full history
 
+## Downloads — Latest Versions
+
+| Application | Latest version | Download |
+|---|---|---|
+| **HudaPay SMS** (Android companion + Scam Shield) | **v3.5.5** | [HudaPay-SMS.apk](https://hudaestore.cyou/downloads/HudaPay-SMS.apk) |
+| **HudaPay for WooCommerce** (plugin) | **v1.2.1** | [hudapay-woocommerce.zip](https://hudaestore.cyou/downloads/hudapay-woocommerce.zip) |
+| **HUDA Bulk SMS Sender** (Android) | **v3.0.0** | [HUDA-Bulk-SMS-Sender.apk](https://hudaestore.cyou/downloads/HUDA-Bulk-SMS-Sender.apk) |
+
+Full release notes, features and install steps: **[RELEASES.md](RELEASES.md)**. The SMS app prompts installed users in-app whenever a new version is published.
+
 ## <img src="https://raw.githubusercontent.com/hudaestore/.github/main/assets/icon-support.svg" width="40" align="center" alt=""> Support
 
 - **Website:** [hudaestore.cyou](https://hudaestore.cyou)
