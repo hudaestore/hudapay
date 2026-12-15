@@ -13,7 +13,7 @@
 [![Free Trial](https://img.shields.io/badge/Free_Trial-3_Days-7B2FFF?style=for-the-badge)](https://hudaestore.cyou)
 [![WooCommerce](https://img.shields.io/badge/WooCommerce-Payment_Plugin-96588A?style=for-the-badge)](#)
 
-Built by [HUDA e-STORE](https://hudaestore.com) · Dhaka, Bangladesh
+**[hudaestore.cyou](https://hudaestore.cyou)** · Powered by [HUDA e-STORE](https://hudaestore.com) · Dhaka, Bangladesh
 
 </div>
 
@@ -78,6 +78,6 @@ Full release notes, features and install steps: **[RELEASES.md](RELEASES.md)**. 
 
 <div align="center">
 
-**HudaPay by HUDA e-STORE — Play More, Pay Less**
+**HudaPay — hudaestore.cyou · Powered by HUDA e-STORE**
 
 </div>

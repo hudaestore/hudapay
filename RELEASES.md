@@ -75,4 +75,4 @@ Send order updates and offers to your customers from your own phone SIM — no m
 
 - **Website:** [hudaestore.cyou](https://hudaestore.cyou) · **Store:** [hudaestore.com](https://hudaestore.com)
 - **Email:** info@hudaestore.com
-- Built by **HUDA e-STORE**, Dhaka, Bangladesh — serving Bangladesh since 2020.
+- **HudaPay** (hudaestore.cyou), powered by HUDA e-STORE, Dhaka, Bangladesh — serving Bangladesh since 2020.
